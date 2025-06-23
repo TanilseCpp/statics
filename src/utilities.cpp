@@ -20,7 +20,7 @@
  *
  */
 
-#include "stats.h"
+#include "utilities.h"
 
 
 void swapPos (unsigned char* n1, unsigned char* n2) {
@@ -73,4 +73,12 @@ unsigned char print_array (unsigned char* test, int SIZE) {
 
   std::cout << "]"<< std::endl;
 
+}
+
+
+void copy_test (unsigned char* test, unsigned char* copy, int SIZE) {
+    
+  for (int i = 0; i < SIZE; i++) {
+        copy[i] = test[i];
+    }
 }

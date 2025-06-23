@@ -19,10 +19,12 @@
  *
  */
 
-
+// Compile whith this:
+// g++ -o ../bin/a.exe main.cpp stats.cpp utilities.cpp -I../inc
 
 #include <iostream>
 #include "stats.h"
+#include "utilities.h"
 
 /* Size of the Data Set */
 constexpr int SIZE = 40;
@@ -52,7 +54,7 @@ int main() {
 
   int median = find_median(test, SIZE);
   std::cout << "La mediana es: " << median << std::endl;
-        
+
   return 0;
 
 }
