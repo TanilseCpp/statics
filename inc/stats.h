@@ -24,57 +24,66 @@
 
 #include<iostream>
 
+class Statistics {
 
-/**
- * @brief Calculate the maximum of a matrix
- *
- * Given a data array and a length, return the maximum.
- *
- * @param test Data array
- * @param SIZE Data array length
- *
- * @return maximum 
- */
-unsigned char find_maximun (unsigned char* test, int len);
+  public:
+
+    Statistics () = default;
+
+    ~Statistics () = default;
 
 
-/**
- * @brief Calculate the minimum of a matrix
- *
- * Given a data array and a length, return the minimum.
- *
- * @param test Data array
- * @param SIZE Data array length
- *
- * @return minimum 
- */
-unsigned char find_min (unsigned char* test, int len);
+    /**
+     * @brief Calculate the maximum of a matrix
+     *
+     * Given a data array and a length, return the maximum.
+     *
+     * @param test Data array
+     * @param SIZE Data array length
+     *
+     * @return maximum 
+     */
+    unsigned char find_maximun (const unsigned char* test, int len);
 
 
-/**
- * @brief Calculate the mean of a matrix
- *
- * Given a data array and a length, return the mean.
- *
- * @param test Data array
- * @param SIZE Data array length
- *
- * @return mean 
- */
-int find_mean (unsigned char* test, int len);
+    /**
+     * @brief Calculate the minimum of a matrix
+     *
+     * Given a data array and a length, return the minimum.
+     *
+     * @param test Data array
+     * @param SIZE Data array length
+     *
+     * @return minimum 
+     */
+    unsigned char find_min (const unsigned char* test, int len);
 
 
-/**
- * @brief Calculate the median of a matrix
- *
- * Given a data array and a length, return the median.
- *
- * @param test Data array
- * @param SIZE Data array length
- *
- * @return median 
- */
-int find_median (unsigned char* test, int len);
+    /**
+     * @brief Calculate the mean of a matrix
+     *
+     * Given a data array and a length, return the mean.
+     *
+     * @param test Data array
+     * @param SIZE Data array length
+     *
+     * @return mean 
+     */
+    int find_mean (const unsigned char* test, int len);
 
+
+    /**
+     * @brief Calculate the median of a matrix
+     *
+     * Given a data array and a length, return the median.
+     *
+     * @param test Data array
+     * @param SIZE Data array length
+     *
+     * @return median 
+     */
+    int find_median (const unsigned char* test, int len);
+
+};
 
 #endif /* __STATS_H__ */

@@ -22,6 +22,7 @@
 #define __UTILITIES_H__
 
 #include<iostream>
+#include "stats.h"
 
 #define LOG(x) std::cout << x << std::endl
 
@@ -72,7 +73,7 @@ unsigned char print_array (unsigned char* test, int len);
  * @param copy Data array copy
  * @param SIZE Data array length 
  */
-void copy_test (unsigned char* test, unsigned char* copy, int len);
+void copy_test (const unsigned char* test, unsigned char* copy, int len);
 
 
 /**
@@ -84,7 +85,9 @@ void copy_test (unsigned char* test, unsigned char* copy, int len);
  * @param test Data array
  * @param SIZE Data array length 
  */
-void print_statistics (unsigned char* test, int SIZE);
+void print_statistics (const unsigned char* test,
+                       int len,
+                       Statistics* stats_obj);
 
 
 #endif /* __UTILITIES_H__ */
