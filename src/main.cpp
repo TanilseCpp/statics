@@ -40,18 +40,8 @@ int main() {
 
   print_array (test, SIZE);
   LOG("");
-
-  int max = find_maximun(test, SIZE);
-  LOG("El maximo es: " << max);
-
-  int min = find_min(test, SIZE);
-  LOG("El minimo es: " << min);  
-
-  int mean = find_mean(test, SIZE);
-  LOG("La media es: " << mean);
-
-  int median = find_median(test, SIZE);
-  LOG("La mediana es: " << median);
+  
+  print_statistics (test, SIZE);
 
   return 0;
 

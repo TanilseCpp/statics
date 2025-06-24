@@ -48,7 +48,7 @@ void swapPos (unsigned char* n1, unsigned char* n2);
  * @param test Data array
  * @param SIZE Data array length
  */
-void bubbleSort (unsigned char* test, int len);
+void bubble_sort (unsigned char* test, int len);
 
 
 /**
@@ -73,6 +73,18 @@ unsigned char print_array (unsigned char* test, int len);
  * @param SIZE Data array length 
  */
 void copy_test (unsigned char* test, unsigned char* copy, int len);
+
+
+/**
+ * @brief Print the statistics on screen
+ *
+ * A function that prints the statistics of a matrix including minimum, maximum,
+ * mean, and median.
+ *
+ * @param test Data array
+ * @param SIZE Data array length 
+ */
+void print_statistics (unsigned char* test, int SIZE);
 
 
 #endif /* __UTILITIES_H__ */

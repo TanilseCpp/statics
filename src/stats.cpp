@@ -30,7 +30,7 @@ unsigned char find_maximun (unsigned char* test, int len) {
 
   copy_test (test, copy, len);
 
-  bubbleSort (copy, len);
+  bubble_sort (copy, len);
 
   unsigned char max = copy[0];
 
@@ -47,7 +47,7 @@ unsigned char find_min (unsigned char* test, int len) {
 
   copy_test (test, copy, len);
 
-  bubbleSort (copy, len);
+  bubble_sort (copy, len);
 
   unsigned char min = copy[len-1];
 
@@ -82,7 +82,7 @@ int find_median (unsigned char* test, int len) {
 
   copy_test (test, copy, len);
 
-  bubbleSort (copy, len);
+  bubble_sort (copy, len);
 
   if ((len % 2) == 0) {
 

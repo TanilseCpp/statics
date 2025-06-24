@@ -21,6 +21,7 @@
  */
 
 #include "utilities.h"
+#include "stats.h"
 
 
 void swapPos (unsigned char* n1, unsigned char* n2) {
@@ -32,7 +33,7 @@ void swapPos (unsigned char* n1, unsigned char* n2) {
 }
 
 
-void bubbleSort (unsigned char* test, int len) {
+void bubble_sort (unsigned char* test, int len) {
 
     int i, j;
    
@@ -81,4 +82,19 @@ void copy_test (unsigned char* test, unsigned char* copy, int len) {
   for (int i = 0; i < len; i++) {
         copy[i] = test[i];
     }
+}
+
+void print_statistics (unsigned char* test, int len) {
+
+  int max = find_maximun(test, len);
+  LOG("El maximo es: " << max);
+
+  int min = find_min(test, len);
+  LOG("El minimo es: " << min);  
+
+  int mean = find_mean(test, len);
+  LOG("La media es: " << mean);
+
+  int median = find_median(test, len);
+  LOG("La mediana es: " << median);
 }
