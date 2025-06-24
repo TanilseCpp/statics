@@ -23,6 +23,9 @@
 
 #include<iostream>
 
+#define LOG(x) std::cout << x << std::endl
+
+
 /**
  * @brief Swap of position for each iteration
  *
@@ -45,7 +48,7 @@ void swapPos (unsigned char* n1, unsigned char* n2);
  * @param test Data array
  * @param SIZE Data array length
  */
-void bubbleSort (unsigned char* test, int SIZE);
+void bubbleSort (unsigned char* test, int len);
 
 
 /**
@@ -57,7 +60,7 @@ void bubbleSort (unsigned char* test, int SIZE);
  * @param SIZE Data array length 
  */
 
-unsigned char print_array (unsigned char* test, int SIZE);
+unsigned char print_array (unsigned char* test, int len);
 
 
 /**
@@ -69,7 +72,7 @@ unsigned char print_array (unsigned char* test, int SIZE);
  * @param copy Data array copy
  * @param SIZE Data array length 
  */
-void copy_test (unsigned char* test, unsigned char* copy, int SIZE);
+void copy_test (unsigned char* test, unsigned char* copy, int len);
 
 
 #endif /* __UTILITIES_H__ */

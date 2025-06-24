@@ -32,13 +32,13 @@ void swapPos (unsigned char* n1, unsigned char* n2) {
 }
 
 
-void bubbleSort (unsigned char* test, int SIZE) {
+void bubbleSort (unsigned char* test, int len) {
 
     int i, j;
    
-  for (int i=0;i<SIZE-1;i++) {
+  for (int i=0;i<len-1;i++) {
 
-    for(int j=0;j<SIZE-i-1;j++) {
+    for(int j=0;j<len-i-1;j++) {
 
       if(test[j] < test[j+1]) {
 
@@ -53,13 +53,13 @@ void bubbleSort (unsigned char* test, int SIZE) {
 }
 
 
-unsigned char print_array (unsigned char* test, int SIZE) {
+unsigned char print_array (unsigned char* test, int len) {
 
   int columns = 8;
 
   std::cout << "[Print array]: [\n";
 
-  for (int i = 0; i < SIZE; i++) {
+  for (int i = 0; i < len; i++) {
 
     std::cout << "\t" << (int)test[i];
     
@@ -76,9 +76,9 @@ unsigned char print_array (unsigned char* test, int SIZE) {
 }
 
 
-void copy_test (unsigned char* test, unsigned char* copy, int SIZE) {
+void copy_test (unsigned char* test, unsigned char* copy, int len) {
     
-  for (int i = 0; i < SIZE; i++) {
+  for (int i = 0; i < len; i++) {
         copy[i] = test[i];
     }
 }
