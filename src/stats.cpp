@@ -21,18 +21,39 @@
  */
 
 #include "stats.h"
+#include "utilities.h"
 
 
-unsigned char find_maximun (unsigned const char* test, int SIZE) {
+unsigned char find_maximun (unsigned char* test, int len) {
 
-  std::cout << "El maximo es: " << (int)test[0] << std::endl;
+  unsigned char* copy = new unsigned char[len];
+
+  copy_test (test, copy, len);
+
+  bubbleSort (copy, len);
+
+  unsigned char max = copy[0];
+
+  delete[] copy;
+
+  return max;
 
 }
 
 
-unsigned char find_min (unsigned char* test, int SIZE) {
+unsigned char find_min (unsigned char* test, int len) {
 
-  std::cout << "El minimo es: " << (int)test[SIZE-1] << std::endl;
+  unsigned char* copy = new unsigned char[len];
+
+  copy_test (test, copy, len);
+
+  bubbleSort (copy, len);
+
+  unsigned char min = copy[len-1];
+
+  delete[] copy;
+
+  return min;
 
 }
 
@@ -54,17 +75,22 @@ int find_mean (unsigned char* test, int SIZE) {
 }
 
 
-int find_median (unsigned char* test, int SIZE) {
+int find_median (unsigned char* test, int len) {
   
   int median = 0;
+  unsigned char* copy = new unsigned char[len];
 
-  if ((SIZE % 2) == 0) {
+  copy_test (test, copy, len);
 
-    median = ( ( test[(SIZE/2) - 1] + test[SIZE/2] ) / 2 );
+  bubbleSort (copy, len);
+
+  if ((len % 2) == 0) {
+
+    median = ( ( copy[(len/2) - 1] + copy[len/2] ) / 2 );
 
   } else {
 
-    median = test[(SIZE + 1) / 2 - 1];
+    median = copy[(len + 1) / 2 - 1];
 
   }
 

@@ -35,7 +35,7 @@
  *
  * @return maximum 
  */
-unsigned char find_maximun (unsigned const char* test, int SIZE);
+unsigned char find_maximun (unsigned char* test, int len);
 
 
 /**
@@ -48,7 +48,7 @@ unsigned char find_maximun (unsigned const char* test, int SIZE);
  *
  * @return minimum 
  */
-unsigned char find_min (unsigned char* test, int SIZE);
+unsigned char find_min (unsigned char* test, int len);
 
 
 /**
@@ -61,7 +61,7 @@ unsigned char find_min (unsigned char* test, int SIZE);
  *
  * @return mean 
  */
-int find_mean (unsigned char* test, int SIZE);
+int find_mean (unsigned char* test, int len);
 
 
 /**
@@ -74,7 +74,7 @@ int find_mean (unsigned char* test, int SIZE);
  *
  * @return median 
  */
-int find_median (unsigned char* test, int SIZE);
+int find_median (unsigned char* test, int len);
 
 
 #endif /* __STATS_H__ */

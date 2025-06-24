@@ -39,21 +39,19 @@ int main() {
   
 
   print_array (test, SIZE);
-  std::cout << std::endl;
+  LOG("");
 
-  bubbleSort(test, SIZE);
-  print_array (test, SIZE);
-  std::cout << std::endl;
+  int max = find_maximun(test, SIZE);
+  LOG("El maximo es: " << max);
 
-  find_maximun(test, SIZE);
-
-  find_min(test, SIZE);
+  int min = find_min(test, SIZE);
+  LOG("El minimo es: " << min);  
 
   int mean = find_mean(test, SIZE);
-  std::cout << "La media es: " << mean << std::endl;
+  LOG("La media es: " << mean);
 
   int median = find_median(test, SIZE);
-  std::cout << "La mediana es: " << median << std::endl;
+  LOG("La mediana es: " << median);
 
   return 0;
 
