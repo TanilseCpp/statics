@@ -24,7 +24,7 @@
 #include "utilities.h"
 
 
-unsigned char find_maximun (unsigned char* test, int len) {
+unsigned char Statistics::find_maximun (const unsigned char* test, int len) {
 
   unsigned char* copy = new unsigned char[len];
 
@@ -41,7 +41,7 @@ unsigned char find_maximun (unsigned char* test, int len) {
 }
 
 
-unsigned char find_min (unsigned char* test, int len) {
+unsigned char Statistics::find_min (const unsigned char* test, int len) {
 
   unsigned char* copy = new unsigned char[len];
 
@@ -58,7 +58,7 @@ unsigned char find_min (unsigned char* test, int len) {
 }
 
 
-int find_mean (unsigned char* test, int SIZE) {
+int Statistics::find_mean (const unsigned char* test, int SIZE) {
   
   int i;
   int sum = 0;
@@ -75,7 +75,7 @@ int find_mean (unsigned char* test, int SIZE) {
 }
 
 
-int find_median (unsigned char* test, int len) {
+int Statistics::find_median (const unsigned char* test, int len) {
   
   int median = 0;
   unsigned char* copy = new unsigned char[len];

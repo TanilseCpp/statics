@@ -21,7 +21,6 @@
  */
 
 #include "utilities.h"
-#include "stats.h"
 
 
 void swapPos (unsigned char* n1, unsigned char* n2) {
@@ -77,24 +76,27 @@ unsigned char print_array (unsigned char* test, int len) {
 }
 
 
-void copy_test (unsigned char* test, unsigned char* copy, int len) {
+void copy_test (const unsigned char* test, unsigned char* copy, int len) {
     
   for (int i = 0; i < len; i++) {
         copy[i] = test[i];
     }
 }
 
-void print_statistics (unsigned char* test, int len) {
 
-  int max = find_maximun(test, len);
+void print_statistics (const unsigned char* test,
+                       int len,
+                       Statistics* stats_obj) {
+
+  int max = stats_obj->find_maximun(test, len);
   LOG("El maximo es: " << max);
 
-  int min = find_min(test, len);
+  int min = stats_obj->find_min(test, len);
   LOG("El minimo es: " << min);  
 
-  int mean = find_mean(test, len);
+  int mean = stats_obj->find_mean(test, len);
   LOG("La media es: " << mean);
 
-  int median = find_median(test, len);
+  int median = stats_obj->find_median(test, len);
   LOG("La mediana es: " << median);
 }
