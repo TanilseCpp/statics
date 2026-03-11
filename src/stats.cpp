@@ -24,53 +24,48 @@
 #include "utilities.h"
 
 
-unsigned char Statistics::find_maximun (const unsigned char* test, int len) {
+unsigned char Statistics::find_max (const unsigned char* test, int len) {
 
-  unsigned char* copy = new unsigned char[len];
+  unsigned char max = test[0];
 
-  copy_test (test, copy, len);
+    for (int i = 1; i < len; i++) {
+        if (test[i] > max) {
+            max = test[i];
+        }
+    }
 
-  bubble_sort (copy, len);
-
-  unsigned char max = copy[0];
-
-  delete[] copy;
-
-  return max;
+    return max;
 
 }
 
 
 unsigned char Statistics::find_min (const unsigned char* test, int len) {
 
-  unsigned char* copy = new unsigned char[len];
+  unsigned char min = test[0];
 
-  copy_test (test, copy, len);
+    for (int i = 1; i < len; i++) {
+        if (test[i] < min) {
+            min = test[i];
+        }
+    }
 
-  bubble_sort (copy, len);
-
-  unsigned char min = copy[len-1];
-
-  delete[] copy;
-
-  return min;
+    return min;
 
 }
 
 
-int Statistics::find_mean (const unsigned char* test, int SIZE) {
+int Statistics::find_mean (const unsigned char* test, int len) {
   
   int i;
   int sum = 0;
 
-  for (i = 0; i < SIZE; i++) {
+  for (i = 0; i < len; i++) {
 
-        sum += *test;
-        test++;
+    sum += test[i];
 
   }
 
-  return (sum / SIZE);
+  return (sum / len);
 
 }
 
@@ -94,6 +89,35 @@ int Statistics::find_median (const unsigned char* test, int len) {
 
   }
 
+  delete[] copy;
+
   return median;
+
+}
+
+
+double Statistics::variance(const unsigned char* test, int len) {
+
+  double mean = find_mean(test, len);
+
+  double var = 0;
+
+  for (int i = 0; i < len; i++) {
+
+    double diff = test[i] - mean;
+    var += diff * diff;
+
+  }
+
+  var = var / len;
+
+  return var;
+
+}
+
+
+double Statistics::standard_deviation(const unsigned char* test, int SIZE) {
+
+  return sqrt(variance(test, SIZE));
 
 }

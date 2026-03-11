@@ -88,7 +88,7 @@ void print_statistics (const unsigned char* test,
                        int len,
                        Statistics* stats_obj) {
 
-  int max = stats_obj->find_maximun(test, len);
+  int max = stats_obj->find_max(test, len);
   LOG("El maximo es: " << max);
 
   int min = stats_obj->find_min(test, len);

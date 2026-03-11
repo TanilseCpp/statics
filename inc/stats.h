@@ -43,7 +43,7 @@ class Statistics {
      *
      * @return maximum 
      */
-    unsigned char find_maximun (const unsigned char* test, int len);
+    unsigned char find_max (const unsigned char* test, int len);
 
 
     /**
@@ -84,6 +84,31 @@ class Statistics {
      */
     int find_median (const unsigned char* test, int len);
 
+
+    /**
+     * @brief Calculate the variance of a matrix
+     *
+     * Given a data array and a length, return the variance.
+     *
+     * @param test Data array
+     * @param SIZE Data array length
+     *
+     * @return variance
+     */
+    double Statistics::variance(const unsigned char* test, int len);
+
+
+/**
+     * @brief Calculate the standard deviation of a matrix
+     *
+     * Given a data array and a length, return the variance.
+     *
+     * @param test Data array
+     * @param SIZE Data array length
+     *
+     * @return standard deviation
+     */
+    double Statistics::standard_deviation(const unsigned char* test, int len);
 };
 
 #endif /* __STATS_H__ */
